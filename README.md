@@ -5,7 +5,7 @@
 
 <!-- BADGES -->
 <div align="center">
-<a href="https://haboud-portfolio.zoerohisarl.com/"><img src="https://img.shields.io/badge/Portfolio-Visit_My_Work-20232a?style=for-the-badge&logo=react&logoColor=61DAFB" alt="Portfolio"/></a>
+<a href="https://haboudi-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit_My_Work-20232a?style=for-the-badge&logo=react&logoColor=61DAFB" alt="Portfolio"/></a>
 <a href="mailto:haboudboukari15@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <a href="https://linkedin.com/in/haboudi-boukari"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 </div>
