@@ -1,6 +1,6 @@
 <!-- HEADER -->
 <div align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=32&duration=3000&pause=1000&color=3399FF&center=true&vCenter=true&width=600&lines=Hi,+I'm+Haboudi+Boukari;Mathematical+Engineer;Full-Stack+Architect;Data+Science+%26+Modeling" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=32&duration=3000&pause=1000&color=3399FF&center=true&vCenter=true&width=600&lines=Hi,+I'm+Haboudi+Boukari;Full-Stack+Architect;Data+Science+%26+Modeling" alt="Typing SVG" />
 </div>
 
 <!-- BADGES -->
